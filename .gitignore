@@ -10,3 +10,10 @@ obj/
 *.suo
 *.userosscache
 *.sln.docstates
+
+# Local configuration and test artifacts
+.env
+.env.*
+!.env.example
+TestResults/
+*.binlog
